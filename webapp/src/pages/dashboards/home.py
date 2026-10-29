@@ -1595,9 +1595,9 @@ def _home_mtn_bg():
     (z-index < conteúdo): fábrica no topo + bobinas no rodapé, bem esmaecidas."""
     return html.Div(
         [
-            html.Img(src="/assets/home-abstract.svg",
+            html.Img(src="/assets/home-aerial.webp",
                      className="home-mtn-bg-img home-mtn-bg-top", alt=""),
-            html.Img(src="/assets/home-abstract.svg",
+            html.Img(src="/assets/home-coils.jpg",
                      className="home-mtn-bg-img home-mtn-bg-bottom", alt=""),
         ],
         className="home-mtn-bg", **{"aria-hidden": "true"},
