@@ -12,7 +12,7 @@ from io import BytesIO
 
 from docx.opc.exceptions import PackageNotFoundError
 from docx.shared import Mm  # docxtpl 0.20.2 não reexporta — usar python-docx (adaptação IM-03)
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from jinja2 import TemplateSyntaxError, UndefinedError
 
 from src.utils import kpi_report_config as cfg
