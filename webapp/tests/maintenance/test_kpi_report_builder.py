@@ -49,7 +49,7 @@ class TestLoadTemplate:
         """CA-6.4 — template default existe → DocxTemplate carregado."""
         tpl = _load_template()
         # DocxTemplate é o tipo esperado de docxtpl
-        from docxtpl import DocxTemplate
+        from docform import DocxTemplate
         assert isinstance(tpl, DocxTemplate)
 
     def test_arquivo_ausente_lanca_template_load_error(self, monkeypatch):
@@ -98,7 +98,7 @@ class TestInjectCustoMensal:
 
     def test_com_dados_cria_inline_image(self, monkeypatch):
         from datetime import datetime
-        from docxtpl import InlineImage
+        from docform import InlineImage
         import plotly.graph_objects as go
         from src.utils import kpi_report_builder as builder
         import src.custos.figuras as figuras
